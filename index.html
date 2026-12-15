@@ -1,0 +1,393 @@
+<!DOCTYPE html>
+<html lang="nl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>AZPP Project Partners</title>
+<meta name="claude:search" content="Website van AZPP, een onafhankelijke technische projectpartner voor de procesindustrie en food &amp; beverage. Een zakelijke one-page site met een geïllustreerde fabriekslijn, diensten, werkwijze in vijf stappen, expertise, de oprichters en contact. Lijkt op een bedrijfswebsite of landingspagina van een ingenieursbureau.">
+<link rel="canonical" href="https://azpp.nl/">
+<meta name="description" content="AZPP Andriessen &amp; Zeeuwen Project Partners: onafhankelijke projectpartner voor technische projecten in de procesindustrie en food &amp; beverage, in Zuid-Nederland en Vlaanderen.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='6' fill='%230b4f8a'/%3E%3Cpath d='M7 24 L16 7 L25 24' fill='none' stroke='%23fff' stroke-width='4'/%3E%3Crect x='11' y='18' width='10' height='4' fill='%23f26a1b'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@100..125,400..800&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;
+  --bg:light-dark(#ffffff,#0c1620);
+  --ink:light-dark(#10202b,#e8eef3);
+  --soft:light-dark(#4a5a66,#a9b7c2);
+  --zone:light-dark(#eef3f8,#13212d);
+  --line:light-dark(#d6e0e8,#24384a);
+  --blue:#0b4f8a;--blue2:#083a66;--orange:#f26a1b;--white:#fff}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth;scroll-padding-top:72px}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.6 Archivo,system-ui,-apple-system,"Segoe UI",sans-serif;overflow-x:clip}
+img,svg{max-width:100%}
+a{color:inherit}
+h1,h2,h3{font-weight:800;font-stretch:108%;line-height:1.08;margin:0 0 .5em}
+h1{font-size:clamp(36px,5.4vw,58px)}
+h2{font-size:clamp(30px,3.6vw,44px)}
+h3{font-size:21px;line-height:1.2}
+p{margin:0 0 1em;max-width:66ch}
+.wrap{max-width:1240px;margin:0 auto}
+.band{padding-block:clamp(48px,7vw,96px);padding-inline:max(5vw,16px)}
+.lead{font-size:clamp(18px,1.6vw,20px);color:var(--soft)}
+
+/* header */
+header{position:sticky;top:0;z-index:5;background:var(--blue2);color:var(--white);padding-inline:max(5vw,16px)}
+header .wrap{display:flex;align-items:center;justify-content:space-between;gap:16px;min-height:64px;flex-wrap:wrap}
+.logo{display:flex;align-items:center;gap:10px;text-decoration:none;font-weight:800;font-stretch:115%;font-size:22px;letter-spacing:.02em}
+.logo small{font-weight:400;font-stretch:100%;font-size:14px;opacity:.8;letter-spacing:0}
+nav{display:flex;gap:4px;flex-wrap:wrap}
+nav a{text-decoration:none;padding:10px 12px;border-radius:6px;font-size:15px}
+nav a:hover,nav a:focus-visible{background:rgba(255,255,255,.12)}
+nav a.cta{background:var(--orange);color:#1a0d04;font-weight:700}
+@media(max-width:760px){nav a:not(.cta){display:none}}
+
+/* hero */
+.hero{background:var(--blue);color:var(--white);padding-block:clamp(40px,6vw,80px) 0}
+.hero .wrap{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.15fr);gap:clamp(24px,4vw,56px);align-items:center}
+.hero p{color:#dbe8f4}
+.hero .lead{color:#dbe8f4}
+.btns{display:flex;gap:12px;flex-wrap:wrap;margin-top:28px}
+.btn{display:inline-flex;align-items:center;min-height:48px;padding:0 22px;border-radius:8px;font-weight:700;text-decoration:none}
+.btn.main{background:var(--orange);color:#1a0d04}
+.btn.ghost{border:2px solid rgba(255,255,255,.5);color:var(--white)}
+.btn:focus-visible,nav a:focus-visible{outline:3px solid var(--orange);outline-offset:2px}
+.hero svg{display:block;width:100%;height:auto;margin-bottom:-4px}
+.facts{display:flex;gap:28px;flex-wrap:wrap;margin-top:32px;font-size:15px;color:#c3d6e8}
+.facts b{display:block;color:var(--white);font-size:18px}
+@media(max-width:860px){.hero .wrap{grid-template-columns:minmax(0,1fr)}}
+
+/* problem */
+.prob{background:var(--zone)}
+.prob .wrap{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.3fr);gap:clamp(24px,4vw,64px)}
+.prob ul{list-style:none;margin:0;padding:0;display:grid;gap:14px}
+.prob li{background:var(--bg);border-left:4px solid var(--orange);padding:14px 18px;border-radius:0 8px 8px 0}
+@media(max-width:860px){.prob .wrap{grid-template-columns:minmax(0,1fr)}}
+
+/* services */
+.grid3{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:20px;margin-top:32px}
+@media(max-width:900px){.grid3{grid-template-columns:minmax(0,1fr)}}
+.svc{border:1px solid var(--line);border-radius:12px;padding:28px;display:flex;flex-direction:column}
+.svc .size{font-weight:700;color:var(--blue);margin-bottom:12px}
+:root[data-theme=dark] .svc .size{color:#7fb6ea}
+@media(prefers-color-scheme:dark){:root:not([data-theme=light]) .svc .size{color:#7fb6ea}}
+.svc ul{margin:0 0 0 1.1em;padding:0;color:var(--soft)}
+.svc li{margin-bottom:4px}
+.svc.main{background:var(--blue);color:var(--white);border-color:var(--blue)}
+.svc.main .size{color:var(--orange)}
+.svc.main ul{color:#dbe8f4}
+.tag{display:inline-block;font-size:13px;font-weight:700;background:var(--orange);color:#1a0d04;padding:3px 10px;border-radius:99px;margin-bottom:12px;align-self:flex-start}
+
+/* approach */
+.steps{list-style:none;margin:32px 0 0;padding:0;display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:0;counter-reset:s}
+.steps li{position:relative;padding:56px 18px 0 0;counter-increment:s}
+.steps li::before{content:counter(s);position:absolute;top:0;left:0;width:40px;height:40px;border-radius:50%;background:var(--blue);color:#fff;font-weight:800;display:grid;place-items:center;z-index:1}
+.steps li::after{content:"";position:absolute;top:19px;left:40px;right:0;height:3px;background:var(--line)}
+.steps li:last-child::after{display:none}
+.steps h3{margin-bottom:6px}
+.steps p{font-size:15px;color:var(--soft)}
+@media(max-width:900px){.steps{grid-template-columns:minmax(0,1fr)}.steps li{padding:0 0 18px 58px}.steps li::after{top:40px;left:19px;width:3px;height:auto;bottom:0;right:auto}}
+
+/* expertise */
+.exp{background:var(--blue2);color:var(--white)}
+.exp .lead{color:#c3d6e8}
+.exp .grid3>div{border-top:4px solid var(--orange);padding-top:20px}
+.exp p{color:#dbe8f4}
+.exp svg{width:56px;height:56px;margin-bottom:12px}
+
+/* why */
+.why{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:20px 48px;margin-top:32px}
+@media(max-width:760px){.why{grid-template-columns:minmax(0,1fr)}}
+.why div{padding-left:18px;border-left:3px solid var(--blue)}
+.why p{color:var(--soft);margin:0}
+
+/* team */
+.team{background:var(--zone)}
+.people{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:20px;margin-top:32px}
+@media(max-width:760px){.people{grid-template-columns:minmax(0,1fr)}}
+.person{background:var(--bg);border-radius:12px;padding:28px;display:grid;grid-template-columns:72px minmax(0,1fr);gap:20px;align-items:start}
+.avatar{width:72px;height:72px;border-radius:50%;background:var(--blue);color:#fff;display:grid;place-items:center;font-weight:800;font-size:24px}
+.person .role{color:var(--orange);font-weight:700;margin-bottom:8px}
+.person p{color:var(--soft);margin:0}
+
+/* contact */
+.contact{background:var(--orange);color:#1a0d04}
+.contact .wrap{display:grid;grid-template-columns:minmax(0,1.2fr) minmax(0,1fr);gap:clamp(24px,4vw,64px);align-items:start}
+@media(max-width:860px){.contact .wrap{grid-template-columns:minmax(0,1fr)}}
+.card{background:#fff;color:#10202b;border-radius:12px;padding:28px}
+.card dl{margin:0;display:grid;grid-template-columns:auto minmax(0,1fr);gap:10px 18px}
+.card dt{font-weight:700}
+.card dd{margin:0}
+footer{background:#081521;color:#a9b7c2;font-size:14px;padding:28px max(5vw,16px)}
+footer .wrap{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap}
+</style>
+</head>
+<body>
+
+<header>
+  <div class="wrap">
+    <a class="logo" href="#top" aria-label="AZPP, naar boven">
+      <svg width="34" height="34" viewBox="0 0 32 32" aria-hidden="true"><rect width="32" height="32" rx="6" fill="#0b4f8a"/><path d="M7 24 L16 7 L25 24" fill="none" stroke="#fff" stroke-width="4"/><rect x="11" y="18" width="10" height="4" fill="#f26a1b"/></svg>
+      <span>AZPP <small>Project Partners</small></span>
+    </a>
+    <nav aria-label="Hoofdmenu">
+      <a href="#diensten">Diensten</a>
+      <a href="#aanpak">Aanpak</a>
+      <a href="#expertise">Expertise</a>
+      <a href="#over-ons">Over ons</a>
+      <a class="cta" href="#contact">Contact</a>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+
+<section class="hero band" aria-labelledby="h-hero">
+  <div class="wrap">
+    <div>
+      <h1 id="h-hero">Van idee naar werkende installatie.</h1>
+      <p class="lead">AZPP is uw onafhankelijke projectpartner voor de procesindustrie, met de nadruk op food &amp; beverage. Wij nemen uw technische projecten uit handen, zodat uw eigen team zich kan richten op de productie.</p>
+      <div class="btns">
+        <a class="btn main" href="#contact">Plan een kennismaking</a>
+        <a class="btn ghost" href="#diensten">Bekijk onze diensten</a>
+      </div>
+      <div class="facts">
+        <span><b>Eén aanspreekpunt</b>van start tot oplevering</span>
+        <span><b>Onafhankelijk</b>niet gebonden aan leveranciers</span>
+        <span><b>Zuid-Nederland en Vlaanderen</b>en verder als het project erom vraagt</span>
+      </div>
+    </div>
+
+    <!-- Illustratie: procestanks, leidingwerk en een verpakkingslijn -->
+    <svg viewBox="0 0 640 440" role="img" aria-label="Illustratie van een fabriekshal met procestanks, leidingwerk en een verpakkingslijn">
+      <defs>
+        <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#1a6bb0"/><stop offset="1" stop-color="#0b4f8a"/></linearGradient>
+        <linearGradient id="steel" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#e9f0f6"/><stop offset=".55" stop-color="#c9d6e2"/><stop offset="1" stop-color="#8fa3b6"/></linearGradient>
+        <linearGradient id="steel2" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#dfe8f0"/><stop offset="1" stop-color="#9fb2c4"/></linearGradient>
+      </defs>
+      <!-- hal -->
+      <path d="M20 440 V150 L170 90 L320 150 L470 90 L620 150 V440 Z" fill="#0e5c9e"/>
+      <path d="M20 150 L170 90 L320 150 L470 90 L620 150" fill="none" stroke="#2a7cc4" stroke-width="6"/>
+      <rect x="60" y="120" width="40" height="22" fill="#2a7cc4" opacity=".6"/>
+      <rect x="380" y="120" width="40" height="22" fill="#2a7cc4" opacity=".6"/>
+      <!-- vloer -->
+      <rect x="0" y="380" width="640" height="60" fill="#083a66"/>
+      <!-- leidingen achter -->
+      <path d="M40 200 H600" stroke="#f26a1b" stroke-width="10" fill="none"/>
+      <path d="M40 200 H600" stroke="#ffa36b" stroke-width="3" fill="none" transform="translate(0,-3)"/>
+      <path d="M40 228 H600" stroke="#d9e3ec" stroke-width="8" fill="none"/>
+      <g fill="#083a66"><rect x="110" y="192" width="6" height="44"/><rect x="290" y="192" width="6" height="44"/><rect x="470" y="192" width="6" height="44"/></g>
+      <!-- tank 1 -->
+      <ellipse cx="120" cy="388" rx="70" ry="10" fill="#062c4e"/>
+      <rect x="70" y="170" width="100" height="200" rx="10" fill="url(#steel)"/>
+      <ellipse cx="120" cy="172" rx="50" ry="16" fill="#f1f6fa"/>
+      <rect x="148" y="190" width="10" height="170" fill="#7f95aa" opacity=".5"/>
+      <rect x="80" y="370" width="8" height="16" fill="#5d748a"/><rect x="152" y="370" width="8" height="16" fill="#5d748a"/>
+      <rect x="96" y="250" width="48" height="26" rx="3" fill="#0b4f8a"/>
+      <text x="120" y="268" fill="#fff" font-size="13" font-family="Archivo,sans-serif" font-weight="700" text-anchor="middle">T-01</text>
+      <!-- tank 2 -->
+      <ellipse cx="240" cy="388" rx="56" ry="9" fill="#062c4e"/>
+      <rect x="200" y="220" width="80" height="150" rx="10" fill="url(#steel)"/>
+      <ellipse cx="240" cy="222" rx="40" ry="13" fill="#f1f6fa"/>
+      <rect x="208" y="370" width="8" height="16" fill="#5d748a"/><rect x="264" y="370" width="8" height="16" fill="#5d748a"/>
+      <rect x="218" y="280" width="44" height="24" rx="3" fill="#0b4f8a"/>
+      <text x="240" y="297" fill="#fff" font-size="13" font-family="Archivo,sans-serif" font-weight="700" text-anchor="middle">T-02</text>
+      <!-- verbinding tanks naar lijn -->
+      <path d="M170 330 H200" stroke="#d9e3ec" stroke-width="10"/>
+      <path d="M280 320 H330 V300" stroke="#d9e3ec" stroke-width="10" fill="none"/>
+      <circle cx="185" cy="330" r="9" fill="#f26a1b"/>
+      <circle cx="305" cy="320" r="9" fill="#f26a1b"/>
+      <!-- machine -->
+      <rect x="318" y="250" width="92" height="104" rx="6" fill="url(#steel2)"/>
+      <rect x="330" y="264" width="44" height="30" rx="3" fill="#0b2a46"/>
+      <rect x="336" y="270" width="32" height="18" fill="#2fb3ff" opacity=".8"/>
+      <circle cx="392" cy="278" r="7" fill="#f26a1b"/>
+      <rect x="330" y="306" width="68" height="8" rx="2" fill="#7f95aa"/>
+      <!-- transportband -->
+      <rect x="410" y="330" width="210" height="14" rx="7" fill="#33495d"/>
+      <g fill="#8fa3b6"><circle cx="424" cy="337" r="5"/><circle cx="470" cy="337" r="5"/><circle cx="516" cy="337" r="5"/><circle cx="562" cy="337" r="5"/><circle cx="606" cy="337" r="5"/></g>
+      <rect x="430" y="344" width="8" height="40" fill="#5d748a"/><rect x="590" y="344" width="8" height="40" fill="#5d748a"/>
+      <!-- dozen -->
+      <g>
+        <rect x="438" y="300" width="36" height="30" fill="#e0a86a"/><rect x="438" y="300" width="36" height="7" fill="#c98b4c"/><rect x="452" y="300" width="8" height="30" fill="#f3d3a8" opacity=".7"/>
+        <rect x="500" y="300" width="36" height="30" fill="#e0a86a"/><rect x="500" y="300" width="36" height="7" fill="#c98b4c"/><rect x="514" y="300" width="8" height="30" fill="#f3d3a8" opacity=".7"/>
+        <rect x="562" y="300" width="36" height="30" fill="#e0a86a"/><rect x="562" y="300" width="36" height="7" fill="#c98b4c"/><rect x="576" y="300" width="8" height="30" fill="#f3d3a8" opacity=".7"/>
+      </g>
+      <!-- pallet -->
+      <rect x="520" y="372" width="86" height="10" fill="#b07a3e"/>
+      <!-- labels -->
+      <g font-family="Archivo,sans-serif" font-size="14" font-weight="700" fill="#fff">
+        <text x="40" y="188">Utilities</text>
+        <text x="318" y="240">Productielijn</text>
+        <text x="470" y="288">Verpakking</text>
+      </g>
+    </svg>
+  </div>
+</section>
+
+<section class="prob band" aria-labelledby="h-prob">
+  <div class="wrap">
+    <div>
+      <h2 id="h-prob">Herkenbaar?</h2>
+      <p class="lead">Veel technische projecten zijn te groot voor de technische dienst, maar te klein voor een groot ingenieursbureau. Daar komen wij in beeld.</p>
+    </div>
+    <ul>
+      <li>Het project blijft liggen omdat de technische dienst druk is met de dagelijkse productie.</li>
+      <li>Er is geen eigen projectorganisatie, of die heeft het te druk.</li>
+      <li>Iedere leverancier levert zijn eigen deel, maar niemand bewaakt het geheel.</li>
+      <li>U wilt het project graag uit handen geven aan één partij die het overzicht houdt.</li>
+    </ul>
+  </div>
+</section>
+
+<section class="band" id="diensten" aria-labelledby="h-dienst">
+  <div class="wrap">
+    <h2 id="h-dienst">Onze diensten</h2>
+    <p class="lead">Wij verkopen geen losse uren, maar een resultaat. U kiest hoeveel u uit handen geeft.</p>
+    <div class="grid3">
+      <article class="svc">
+        <h3>Project Support</h3>
+        <div class="size">Hulp bij een deel van uw project</div>
+        <p>U houdt zelf de regie. Wij helpen waar het nodig is.</p>
+        <ul>
+          <li>Projectbegeleiding</li>
+          <li>Kostenraming en planning</li>
+          <li>Offertes opvragen en leveranciers kiezen</li>
+          <li>Ondersteuning bij het in bedrijf nemen</li>
+        </ul>
+      </article>
+      <article class="svc main">
+        <span class="tag">Onze kern</span>
+        <h3>Project Delivery</h3>
+        <div class="size">Wij leiden het hele project</div>
+        <p>Eén projectteam dat verantwoordelijk is van het eerste plan tot de oplevering. Voor projecten van ongeveer €50.000 tot €250.000.</p>
+        <ul>
+          <li>Projectmanagement van begin tot eind</li>
+          <li>Engineering en ontwerp</li>
+          <li>Inkoop en aansturen van leveranciers</li>
+          <li>Veiligheid, kwaliteit, planning en budget</li>
+          <li>Testen, opleveren en overdracht aan productie</li>
+        </ul>
+      </article>
+      <article class="svc">
+        <h3>EPC Projectrealisatie</h3>
+        <div class="size">Alles onder één dak, in overleg</div>
+        <p>Voor grotere projecten nemen wij, na een zorgvuldige toets, de volledige verantwoordelijkheid voor engineering, inkoop en bouw.</p>
+        <ul>
+          <li>Engineering</li>
+          <li>Inkoop (procurement)</li>
+          <li>Bouw en montage (construction)</li>
+          <li>In bedrijf nemen</li>
+        </ul>
+      </article>
+    </div>
+  </div>
+</section>
+
+<section class="band" id="aanpak" aria-labelledby="h-aanpak" style="padding-top:0">
+  <div class="wrap">
+    <h2 id="h-aanpak">Onze aanpak in vijf stappen</h2>
+    <p class="lead">Een vaste werkwijze, op maat gemaakt voor de grootte van uw project. Na elke stap beslist u samen met ons over de volgende.</p>
+    <ol class="steps">
+      <li><h3>Verkennen</h3><p>Wat is het probleem, wat wilt u bereiken en wat mag het ongeveer kosten?</p></li>
+      <li><h3>Uitwerken</h3><p>Mogelijke oplossingen naast elkaar zetten, de beste kiezen en een kostenraming en planning maken.</p></li>
+      <li><h3>Voorbereiden</h3><p>Detailontwerp, offertes, vergunningen, veiligheid en contracten regelen.</p></li>
+      <li><h3>Uitvoeren</h3><p>Aansturen op de bouwplaats en bewaken van kwaliteit, planning en budget.</p></li>
+      <li><h3>Opleveren</h3><p>Testen, documentatie, training en overdracht aan uw productie.</p></li>
+    </ol>
+  </div>
+</section>
+
+<section class="exp band" id="expertise" aria-labelledby="h-exp">
+  <div class="wrap">
+    <h2 id="h-exp">Waar wij goed in zijn</h2>
+    <p class="lead">Wij kennen de fabrieksvloer: productie, onderhoud en projecten.</p>
+    <div class="grid3">
+      <div>
+        <svg viewBox="0 0 56 56" aria-hidden="true"><rect x="4" y="34" width="48" height="8" rx="4" fill="#fff"/><rect x="10" y="20" width="12" height="12" fill="#f26a1b"/><rect x="30" y="20" width="12" height="12" fill="#f26a1b"/><circle cx="12" cy="38" r="2" fill="#083a66"/><circle cx="28" cy="38" r="2" fill="#083a66"/><circle cx="44" cy="38" r="2" fill="#083a66"/></svg>
+        <h3>Productie- en verpakkingslijnen</h3>
+        <p>Nieuwe lijnen, uitbreidingen en aanpassingen, van het proces tot de doos op de pallet.</p>
+      </div>
+      <div>
+        <svg viewBox="0 0 56 56" aria-hidden="true"><path d="M6 16 H30 V40 H50" fill="none" stroke="#fff" stroke-width="8"/><circle cx="30" cy="16" r="6" fill="#f26a1b"/><rect x="40" y="34" width="4" height="12" fill="#f26a1b"/></svg>
+        <h3>Piping en utilities</h3>
+        <p>Proces- en utilityleidingen, stoom, perslucht, koeling en water: alles wat uw fabriek laat draaien.</p>
+      </div>
+      <div>
+        <svg viewBox="0 0 56 56" aria-hidden="true"><path d="M28 6 C14 18 14 36 28 50 C42 36 42 18 28 6 Z" fill="#fff"/><path d="M28 14 V44" stroke="#f26a1b" stroke-width="4"/></svg>
+        <h3>Verduurzaming en CO₂-reductie</h3>
+        <p>Energie besparen, warmte terugwinnen en elektrificeren, met een plan dat ook financieel klopt.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="band" aria-labelledby="h-why">
+  <div class="wrap">
+    <h2 id="h-why">Waarom AZPP?</h2>
+    <div class="why">
+      <div><h3>Wij ontzorgen</h3><p>U geeft het project uit handen. Wij houden het overzicht en u houdt tijd over voor uw productie.</p></div>
+      <div><h3>Onafhankelijk</h3><p>Wij zijn niet gebonden aan leveranciers. Wij kiezen samen met u de oplossing die het beste past.</p></div>
+      <div><h3>Eén aanspreekpunt</h3><p>Geen losse partijen die langs elkaar heen werken, maar één team dat verantwoordelijk is.</p></div>
+      <div><h3>Duidelijke afspraken</h3><p>Een vaste prijs per fase waar dat kan, en extra werk alleen na schriftelijk akkoord.</p></div>
+    </div>
+  </div>
+</section>
+
+<section class="team band" id="over-ons" aria-labelledby="h-team">
+  <div class="wrap">
+    <h2 id="h-team">Over ons</h2>
+    <p class="lead">AZPP staat voor Andriessen &amp; Zeeuwen Project Partners. Twee oprichters met praktijkervaring in productie, onderhoud en projecten in de industrie.</p>
+    <div class="people">
+      <div class="person">
+        <div class="avatar" aria-hidden="true">JA</div>
+        <div>
+          <h3>Jens Andriessen</h3>
+          <div class="role">Commercieel directeur</div>
+          <p>Uw eerste aanspreekpunt voor nieuwe projecten, offertes en afspraken.</p>
+        </div>
+      </div>
+      <div class="person">
+        <div class="avatar" aria-hidden="true">MZ</div>
+        <div>
+          <h3>Mick Zeeuwen</h3>
+          <div class="role">Technisch directeur</div>
+          <p>Verantwoordelijk voor de techniek, de uitvoering en de kwaliteit van onze projecten.</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="contact band" id="contact" aria-labelledby="h-contact">
+  <div class="wrap">
+    <div>
+      <h2 id="h-contact">Heeft u een project dat blijft liggen?</h2>
+      <p class="lead" style="color:#2b1606">Vertel ons waar u tegenaan loopt. In een vrijblijvend gesprek kijken we samen wat er nodig is en hoe wij u kunnen helpen.</p>
+    </div>
+    <div class="card">
+      <h3>Neem contact op</h3>
+      <dl>
+        <dt>E-mail</dt><dd><a href="mailto:info@azpp.nl">info@azpp.nl</a></dd>
+        <dt>Telefoon</dt><dd>volgt binnenkort</dd>
+        <dt>Werkgebied</dt><dd>Zuid-Nederland en Vlaanderen</dd>
+      </dl>
+    </div>
+  </div>
+</section>
+
+</main>
+
+<footer>
+  <div class="wrap">
+    <span>© 2026 AZPP Andriessen &amp; Zeeuwen Project Partners</span>
+    <span>azpp.nl · KvK-nummer volgt</span>
+  </div>
+</footer>
+
+</body>
+</html>
