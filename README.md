@@ -4,7 +4,7 @@ De website van AZPP (Andriessen & Zeeuwen Project Partners), bedoeld voor **azpp
 
 ## Hoe zit het in elkaar?
 
-De hele website is één bestand: `index.html`. Er is geen bouwstap of extra software nodig.
+De Nederlandse pagina is `index.html`, de Engelse staat in `en/index.html`. Er is geen bouwstap of extra software nodig.
 
 - Teksten aanpassen: open `index.html` en zoek de tekst die je wilt veranderen.
 - Bekijken op je eigen computer: dubbelklik op `index.html`, dan opent hij in je browser.
