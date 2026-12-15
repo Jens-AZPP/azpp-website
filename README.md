@@ -1,6 +1,6 @@
 # Website AZPP
 
-De website van AZPP (Andriessen & Zeeuwen Project Partners), bedoeld voor **azpp.nl**.
+De website van AZPP (Andriess en Zeeuwen Project Partners), bedoeld voor **azpp.nl**.
 
 ## Hoe zit het in elkaar?
 
